@@ -1,0 +1,6 @@
+{
+  "name": "Tecnigrafo — Laboratorio di Disegno Tecnico",
+  "description": "Ambiente interattivo per il disegno tecnico assistito, costruzioni geometriche passo passo animate, proiezioni ortogonali, assonometrie e archivi tecnici.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
