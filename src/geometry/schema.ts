@@ -3,19 +3,19 @@ import {
   buildAxonometricHexPrism,
   buildAxonometricLBlock,
   buildAxonometricPyramid,
-} from './generators/axonometries';
+} from './generators/axonometries.ts';
 import {
   buildDodecagonalStar,
   buildEightPointStar,
   buildPolycentricSpiral,
   buildSixPetalRosette,
-} from './generators/decorativeMotifs';
+} from './generators/decorativeMotifs.ts';
 import {
   buildOrthogonalCylinder,
   buildOrthogonalHexPrism,
   buildOrthogonalPrism,
   buildOrthogonalPyramid,
-} from './generators/orthogonalProjections';
+} from './generators/orthogonalProjections.ts';
 import {
   buildGeneralInscribedPolygon,
   buildInscribedHexagon,
@@ -23,7 +23,7 @@ import {
   buildInscribedPentagon,
   buildInscribedSquare,
   buildInscribedTriangle,
-} from './generators/polygonsByCircle';
+} from './generators/polygonsByCircle.ts';
 import {
   buildGeneralPolygonBySide,
   buildHexagonBySide,
@@ -31,12 +31,12 @@ import {
   buildPentagonBySide,
   buildSquareBySide,
   buildTriangleBySide,
-} from './generators/polygonsBySide';
+} from './generators/polygonsBySide.ts';
 import type {
   ConstructionBlueprint,
   ConstructionCategory,
   ConstructionStep,
-} from './types';
+} from './types.ts';
 
 export type ProjectionType =
   | 'ortogonale'

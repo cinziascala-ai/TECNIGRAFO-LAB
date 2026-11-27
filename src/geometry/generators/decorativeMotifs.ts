@@ -1,5 +1,5 @@
-import { polar } from '../math';
-import type { ConstructionBlueprint, ConstructionStep, Point2D, Primitive } from '../types';
+import { polar } from '../math.ts';
+import type { ConstructionBlueprint, ConstructionStep, Point2D, Primitive } from '../types.ts';
 
 export function buildSixPetalRosette(radius = 30): ConstructionBlueprint {
   const O: Point2D = { x: 0, y: 0 };

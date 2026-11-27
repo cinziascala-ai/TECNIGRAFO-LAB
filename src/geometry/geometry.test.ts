@@ -7,12 +7,12 @@ import {
   intersectSegmentCircle,
   intersectSegmentSegment,
   snapPoint,
-} from './math';
-import { buildConstruction, getArchiveCatalog, matchLocalExerciseQuery } from './catalog';
-import { buildSvgDocument } from './exportSvg';
-import { buildPentagonBySide, buildTriangleBySide } from './generators/polygonsBySide';
-import { buildInscribedPentagon } from './generators/polygonsByCircle';
-import { buildAxonometricCuboid, projectAxonometric } from './generators/axonometries';
+} from './math.ts';
+import { buildConstruction, getArchiveCatalog, matchLocalExerciseQuery } from './catalog.ts';
+import { buildSvgDocument } from './exportSvg.ts';
+import { buildPentagonBySide, buildTriangleBySide } from './generators/polygonsBySide.ts';
+import { buildInscribedPentagon } from './generators/polygonsByCircle.ts';
+import { buildAxonometricCuboid, projectAxonometric } from './generators/axonometries.ts';
 
 test('segment and circle intersections return accurate coordinates', () => {
   const hit = intersectSegmentSegment(

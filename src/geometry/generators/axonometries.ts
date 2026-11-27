@@ -1,5 +1,5 @@
-import { degToRad, polar } from '../math';
-import type { ConstructionBlueprint, ConstructionStep, Point2D, Primitive } from '../types';
+import { degToRad, polar } from '../math.ts';
+import type { ConstructionBlueprint, ConstructionStep, Point2D, Primitive } from '../types.ts';
 
 export type AxonMode = 'isometrica' | 'cavaliera' | 'monometrica';
 

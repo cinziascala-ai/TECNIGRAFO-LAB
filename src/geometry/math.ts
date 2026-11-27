@@ -1,4 +1,4 @@
-import type { Point2D, Primitive, SnapResult, SnapSettings } from './types';
+import type { Point2D, Primitive, SnapResult, SnapSettings } from './types.ts';
 
 const EPS = 1e-6;
 

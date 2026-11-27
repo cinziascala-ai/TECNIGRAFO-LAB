@@ -1,12 +1,12 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { computeStepFrame } from './animationEngine';
-import { buildPentagonBySide } from './generators/polygonsBySide';
+import { computeStepFrame } from './animationEngine.ts';
+import { buildPentagonBySide } from './generators/polygonsBySide.ts';
 import {
   translateExercisePayloadToBlueprint,
   validateStandardExercisePayload,
   type StandardExercisePayload,
-} from './schema';
+} from './schema.ts';
 
 test('validateStandardExercisePayload accepts valid payloads and rejects invalid ones', () => {
   const validPayload: StandardExercisePayload = {

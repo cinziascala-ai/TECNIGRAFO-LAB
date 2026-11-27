@@ -1,5 +1,5 @@
-import { arcSweepDeg, lerpPoint, polar } from './math';
-import type { ConstructionStep, LineStyle, Point2D, Primitive } from './types';
+import { arcSweepDeg, lerpPoint, polar } from './math.ts';
+import type { ConstructionStep, LineStyle, Point2D, Primitive } from './types.ts';
 
 export interface AnimatedPrimitiveInstruction {
   primitive: Primitive;

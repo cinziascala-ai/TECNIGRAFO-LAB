@@ -7,21 +7,21 @@ import {
   buildConstruction,
   getArchiveCatalog,
   matchLocalExerciseQuery,
-} from './src/geometry/catalog';
+} from './src/geometry/catalog.ts';
 import {
   translateExercisePayloadToBlueprint,
   validateStandardExercisePayload,
-} from './src/geometry/schema';
+} from './src/geometry/schema.ts';
 import type {
   ConstructionBlueprint,
   ConstructionStep,
   LineStyle,
   Primitive,
-} from './src/geometry/types';
+} from './src/geometry/types.ts';
 import {
   fetchExternalArchiveReference,
   queryExternalExercisePayloads,
-} from './server/archiveBridge';
+} from './server/archiveBridge.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PORT = Number(process.env.PORT || 3000);

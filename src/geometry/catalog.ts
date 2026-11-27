@@ -1,4 +1,4 @@
-import type { ConstructionBlueprint, ConstructionSummary } from './types';
+import type { ConstructionBlueprint, ConstructionSummary } from './types.ts';
 import {
   buildGeneralPolygonBySide,
   buildHexagonBySide,
@@ -6,7 +6,7 @@ import {
   buildPentagonBySide,
   buildSquareBySide,
   buildTriangleBySide,
-} from './generators/polygonsBySide';
+} from './generators/polygonsBySide.ts';
 import {
   buildGeneralInscribedPolygon,
   buildInscribedHexagon,
@@ -14,25 +14,25 @@ import {
   buildInscribedPentagon,
   buildInscribedSquare,
   buildInscribedTriangle,
-} from './generators/polygonsByCircle';
+} from './generators/polygonsByCircle.ts';
 import {
   buildDodecagonalStar,
   buildEightPointStar,
   buildPolycentricSpiral,
   buildSixPetalRosette,
-} from './generators/decorativeMotifs';
+} from './generators/decorativeMotifs.ts';
 import {
   buildOrthogonalCylinder,
   buildOrthogonalHexPrism,
   buildOrthogonalPrism,
   buildOrthogonalPyramid,
-} from './generators/orthogonalProjections';
+} from './generators/orthogonalProjections.ts';
 import {
   buildAxonometricCuboid,
   buildAxonometricHexPrism,
   buildAxonometricLBlock,
   buildAxonometricPyramid,
-} from './generators/axonometries';
+} from './generators/axonometries.ts';
 
 type FactoryFn = (params?: Record<string, number>) => ConstructionBlueprint;
 

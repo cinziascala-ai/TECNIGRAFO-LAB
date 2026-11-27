@@ -1,5 +1,5 @@
-import { polar } from '../math';
-import type { ConstructionBlueprint, ConstructionStep, Point2D, Primitive } from '../types';
+import { polar } from '../math.ts';
+import type { ConstructionBlueprint, ConstructionStep, Point2D, Primitive } from '../types.ts';
 
 function mongeFrameStep(id: string): ConstructionStep {
   return {

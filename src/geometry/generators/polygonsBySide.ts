@@ -1,5 +1,5 @@
-import { angleDeg, dist, intersectCircles, midPoint, polar } from '../math';
-import type { ConstructionBlueprint, ConstructionStep, Point2D } from '../types';
+import { angleDeg, dist, intersectCircles, midPoint, polar } from '../math.ts';
+import type { ConstructionBlueprint, ConstructionStep, Point2D } from '../types.ts';
 
 export function buildTriangleBySide(side = 70): ConstructionBlueprint {
   const A: Point2D = { x: -side / 2, y: -side * 0.28 };

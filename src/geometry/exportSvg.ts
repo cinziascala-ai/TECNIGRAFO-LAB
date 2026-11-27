@@ -1,5 +1,5 @@
-import { arcSweepDeg, degToRad, polar } from './math';
-import type { ConstructionBlueprint, LineStyle, Primitive, UserEntity } from './types';
+import { arcSweepDeg, degToRad, polar } from './math.ts';
+import type { ConstructionBlueprint, LineStyle, Primitive, UserEntity } from './types.ts';
 
 function strokeForStyle(style: LineStyle | undefined) {
   switch (style) {

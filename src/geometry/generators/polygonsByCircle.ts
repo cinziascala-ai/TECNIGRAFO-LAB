@@ -1,5 +1,5 @@
-import { angleDeg, dist, midPoint, polar } from '../math';
-import type { ConstructionBlueprint, ConstructionStep, Point2D } from '../types';
+import { angleDeg, dist, midPoint, polar } from '../math.ts';
+import type { ConstructionBlueprint, ConstructionStep, Point2D } from '../types.ts';
 
 export function buildInscribedTriangle(radius = 55): ConstructionBlueprint {
   const O: Point2D = { x: 0, y: 0 };

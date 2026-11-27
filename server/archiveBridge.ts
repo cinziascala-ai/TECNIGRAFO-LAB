@@ -2,8 +2,8 @@ import type {
   ProjectionType,
   StandardExerciseKind,
   StandardExercisePayload,
-} from '../src/geometry/schema';
-import type { ExternalReference } from '../src/geometry/types';
+} from '../src/geometry/schema.ts';
+import type { ExternalReference } from '../src/geometry/types.ts';
 
 const HEADERS = {
   'User-Agent': 'TecnigrafoApp/1.0 (Educational Technical Drawing)',
